@@ -1,0 +1,57 @@
+# Castañeda
+
+> Botiga de recanvis d'automòbil a la Ronda Ibèrica, 169, Vilanova i la Geltrú. Peces, olis, filtres i accessoris, amb cerca per matrícula i consell.
+
+Recanvis d'automòbil · Vilanova.
+
+Castañeda és una botiga de recanvis i accessoris d'automòbil a la Ronda Ibèrica, a Vilanova.
+El problema dels recanvis no és el preu: és encertar la referència. Amb el model del cotxe o la matrícula es busca la peça exacta, i si no hi és al taulell es demana i s'avisa quan arriba.
+
+## Què hi trobaràs
+
+El recanvi que es fa servir cada dia i la peça concreta que s'ha d'encarregar. Tot amb consell.
+
+- **Recanvi mecànic**: Filtres, frens, embragatge i peces de motor per a les marques habituals.
+- **Olis i líquids**: L'oli que demana el fabricant, refrigerant i líquid de frens, sense equivocar-se de tipus.
+- **Bateries**: Amb l'amperatge i la mida que necessita el cotxe, i el consell de com cuidar-les.
+- **Accessoris**: Eines, neteja i el que fa falta per mantenir el cotxe en condicions.
+- **Encàrrecs**: Si la peça no és al taulell, es demana i s'avisa quan arriba.
+- **Consell**: Quin recanvi encaixa, quin oli toca i què es pot fer un mateix.
+
+## Com trobar la peça
+
+Amb el model o la matrícula es pot buscar la referència exacta.
+
+- **Dius el cotxe**: Marca, model, any o matrícula: amb això es busca la referència.
+- **Es comprova**: Es mira que la peça encaixi amb el motor i l'acabat del vehicle.
+- **Es tria**: Entre les opcions disponibles, amb el consell de quina convé.
+- **T'ho emportes**: O s'encarrega i s'avisa quan arriba, si no és al taulell.
+
+## Practical information
+
+- Address: Ronda Ibèrica, 169, 08800 Vilanova i la Geltrú, Barcelona
+- Phone: 938 93 88 28 (+34938938828)
+- Google listing: https://maps.google.com/?cid=16081422876717198281&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA
+- Directions: https://www.google.com/maps/dir/?api=1&destination=41.2272353,1.7167743999999998
+- Plus code: 6PG8+VP Vilanova i la Geltrú, Spain
+- Rating: 4.7/5 from 199 Google reviews
+- Coordinates: 41.2272353, 1.7167743999999998
+
+## What customers say
+
+> "Servei excel·lent de la mà de José. Molt professional, amable i sempre disposat a ajudar a trobar la peça correcta. Servei ràpid, bons preus i gran coneixement del sector." — Makanaki
+
+> "Molt bona experiència comprant oli per al meu Ford Puma. Vaig trobar exactament el producte que necessitava a bon preu, i va arribar de seguida. Tot va encaixar perfectament." — Vaskovaelitsa Super Mama
+
+> "Servei excel·lent i molt professional. Són un equip fantàstic." — Marta Batlle
+
+## Languages
+
+- [Català](https://castaneda.vilanovailageltru.info/) — default
+- [Español](https://castaneda.vilanovailageltru.info/es/)
+- [English](https://castaneda.vilanovailageltru.info/en/)
+
+## Canonical
+
+- Home: https://castaneda.vilanovailageltru.info
+- Sitemap: https://castaneda.vilanovailageltru.info/sitemap.xml
