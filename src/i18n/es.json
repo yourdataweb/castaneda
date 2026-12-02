@@ -1,211 +1,212 @@
 {
-  "lang": "es",
-  "locale": "es_ES",
-  "ogLocale": "es_ES",
-  "pathPrefix": "../",
-  "countryName": "España",
-  "brand_sub": "Recanvis d'automòbil · Vilanova",
-  "nav": {
-    "s1": "La tienda",
-    "s2": "Qué encontrarás",
-    "s3": "Cómo comprar",
-    "s4": "Detrás del mostrador",
-    "s5": "Opiniones",
-    "contact": "Contacto",
-    "skip": "Ve al contenido principal",
-    "label": "Navegación principal"
-  },
-  "hero": {
-    "eyebrow": "Ronda Ibèrica, 169 · Vilanova i la Geltrú",
-    "title": "Recanvis i accessoris de cotxe",
-    "subtitle": "La pieza que te falta para el coche, encontrada por modelo o por matrícula. Aceite, filtros y recambio con el consejo de quien sabe.",
-    "ctaPrimary": "Llamar a la tienda",
-    "ctaSecondary": "Cómo llegar",
-    "fact1": "Recambios para todas las marcas",
-    "fact2": "Aceites, filtros y baterías",
-    "fact3": "Búsqueda por matrícula",
-    "viewOnGoogle": "Ver la ficha en Google",
-    "photoAlt": "Interior de la tienda de recambios, con piezas y aceites",
-    "photoCredit": "Foto",
-    "headline": "Recambios y accesorios de coche"
-  },
-  "about": {
-    "eyebrow": "La tienda",
-    "title": "Una tienda donde la pieza correcta llega enseguida",
-    "lead": "Castañeda es una tienda de recambios y accesorios de automóvil en la Ronda Ibèrica, en Vilanova.",
-    "body1": "El problema de los recambios no es el precio: es acertar la referencia. Con el modelo del coche o la matrícula se busca la pieza exacta, y si no está en el mostrador se pide y se avisa cuando llega.",
-    "body2": "Los clientes destacan el conocimiento: quien atiende sabe qué va bien y qué no, y eso ahorra viajes y devoluciones. También el precio, que suele ser mejor que en otros sitios.",
-    "fact1Label": "On som",
-    "fact1Value": "Ronda Ibèrica",
-    "fact2Label": "Marques",
-    "fact2Value": "Totes les habituals",
-    "fact3Label": "Cerca",
-    "fact3Value": "Per matrícula",
-    "fact4Label": "Consell",
-    "fact4Value": "Inclòs"
-  },
-  "features": {
-    "eyebrow": "Qué encontrarás",
-    "title": "Qué encontrarás",
-    "lead": "El recambio que se usa cada día y la pieza concreta que hay que encargar. Todo con consejo.",
-    "items": {
-      "p1": {
-        "title": "Recambio mecánico",
-        "text": "Filtros, frenos, embrague y piezas de motor para las marcas habituales."
-      },
-      "p2": {
-        "title": "Aceites y líquidos",
-        "text": "El aceite que pide el fabricante, refrigerante y líquido de frenos, sin equivocarse de tipo."
-      },
-      "p3": {
-        "title": "Baterías",
-        "text": "Con el amperaje y la medida que necesita el coche, y el consejo de cómo cuidarlas."
-      },
-      "p4": {
-        "title": "Accesorios",
-        "text": "Herramientas, limpieza y lo necesario para mantener el coche en condiciones."
-      },
-      "p5": {
-        "title": "Encargos",
-        "text": "Si la pieza no está en el mostrador, se pide y se avisa cuando llega."
-      },
-      "p6": {
-        "title": "Consejo",
-        "text": "Qué recambio encaja, qué aceite toca y qué se puede hacer uno mismo."
-      }
-    }
-  },
-  "menu": {
-    "eyebrow": "Cómo comprar",
-    "title": "Cómo encontrar la pieza",
-    "lead": "Con el modelo o la matrícula se puede buscar la referencia exacta.",
-    "note": "Si tienes el número de chasis, tráelo: es la forma más segura de acertar la pieza.",
-    "items": {
-      "s1": {
-        "title": "Dices el coche",
-        "text": "Marca, modelo, año o matrícula: con eso se busca la referencia."
-      },
-      "s2": {
-        "title": "Se comprueba",
-        "text": "Se mira que la pieza encaje con el motor y el acabado del vehículo."
-      },
-      "s3": {
-        "title": "Se elige",
-        "text": "Entre las opciones disponibles, con el consejo de cuál conviene."
-      },
-      "s4": {
-        "title": "Te lo llevas",
-        "text": "O se encarga y se avisa cuando llega, si no está en el mostrador."
-      }
-    }
-  },
-  "aside": {
-    "eyebrow": "Detrás del mostrador",
-    "title": "Acertar la referencia es medio trabajo",
-    "text": "No todas las piezas de un mismo modelo son iguales: hay años, motores y acabados diferentes. Por eso la matrícula o el número de chasis son el mejor punto de partida.",
-    "note": "Si no sabes qué pieza necesitas, trae una foto de la pieza vieja o la matrícula: con eso se puede buscar.",
-    "chip1": "Recambio",
-    "chip2": "Aceites",
-    "chip3": "Baterías",
-    "chip4": "Accesorios"
-  },
-  "reviews": {
-    "eyebrow": "Opiniones",
-    "title": "Lo que dicen los clientes",
-    "lead": "Opiniones publicadas en la ficha de Google de la tienda, reproducidas tal como las escribieron.",
-    "starsLabel": "{n} de 5 estrellas",
-    "reviewsWord": "opiniones",
-    "onGoogle": "en Google",
-    "readAll": "Leer todas las opiniones",
-    "items": {
-      "r1": {
-        "text": "Servicio excelente de la mano de José. Muy profesional, amable y siempre dispuesto a ayudar a encontrar la pieza correcta. Servicio rápido, buenos precios y gran conocimiento del sector.",
-        "author": "Makanaki",
-        "meta": "Hace 5 meses",
-        "stars": 5
-      },
-      "r2": {
-        "text": "Muy buena experiencia comprando aceite para mi Ford Puma. Encontré exactamente el producto que necesitaba a buen precio, y llegó enseguida. Todo encajó perfectamente.",
-        "author": "Vaskovaelitsa Super Mama",
-        "meta": "Hace 6 meses",
-        "stars": 5
-      },
-      "r3": {
-        "text": "Servicio excelente y muy profesional. Son un equipo fantástico.",
-        "author": "Marta Batlle",
-        "meta": "Hace un mes",
-        "stars": 5
-      }
-    }
-  },
-  "contact": {
-    "eyebrow": "Contacto",
-    "title": "Pasa por la tienda o llama",
-    "lead": "Para saber si hay una pieza, llama con la matrícula a mano: se puede comprobar en el momento.",
-    "addressLabel": "Dirección",
-    "phoneNote": "Llamada directa a la tienda.",
-    "plusCodeLabel": "Plus code",
-    "listingLabel": "Ficha en Google",
-    "mapNote": "El mapa se carga cuando aceptas las cookies. También puedes abrir la ubicación directamente en Google Maps.",
-    "mapLoad": "Cargar el mapa",
-    "mapTitle": "Mapa con la ubicación de la tienda",
-    "ctaCall": "Llamar a la tienda",
-    "ctaDirections": "Indicaciones",
-    "whatsappCta": "Escribir por WhatsApp"
-  },
-  "footer": {
-    "tagline": "Recambios y accesorios de automóvil en la Ronda Ibèrica, Vilanova.",
-    "navTitle": "Secciones",
-    "contactTitle": "Contacto",
-    "legalTitle": "Información",
-    "siteLink": "Ficha en Google",
-    "legal": "Este sitio solo usa cookies analíticas, y solo si las aceptas. No hay publicidad ni perfiles de visitantes."
-  },
-  "meta": {
-    "title": "Castañeda · Recanvis i accessoris de cotxe · Vilanova i la Geltrú",
-    "description": "Botiga de recanvis d'automòbil a la Ronda Ibèrica, 169, Vilanova i la Geltrú. Peces, olis, filtres i accessoris, amb cerca per matrícula i consell.",
-    "ogAlt": "Castañeda, botiga de recanvis a Vilanova i la Geltrú"
-  },
-  "brand": {
-    "sub": "Recambios de automóvil · Vilanova"
-  },
-  "cookies": {
-    "policy": "Cookies",
-    "accept": "Aceptar",
-    "reject": "Solo esenciales",
-    "text": "Usamos cookies analíticas para saber cómo se consulta el sitio. Puedes aceptarlas o quedarte solo con las esenciales."
-  },
-  "a11y": {
-    "langSwitch": "Cambio de idioma",
-    "menuToggle": "Abre el menú"
-  },
-  "offer": {
-    "kicker": "La hemos hecho para tu negocio",
-    "title": "Solo tienes que decidir si la quieres.",
-    "lead": "",
-    "priceWasLabel": "Hacerla desde cero",
-    "priceWas": "800 – 1.800 € + mantenimiento",
-    "priceNowLabel": "Con nosotros",
-    "priceNow": "120 €",
-    "priceNowNote": "al año + IVA",
-    "priceEquiv": "Son 10 € al mes, todo incluido.",
-    "features": [
-      "Tres idiomas: catalán, castellano e inglés",
-      "Preparada para Google y para los asistentes de IA",
-      "Tus opiniones reales de Google, ya incluidas",
-      "Hecha para el móvil, la tableta y el ordenador"
-    ],
-    "until": "En línea hasta el",
-    "days": "Quedan {n} días",
-    "cta": "Me la quedo",
-    "ctaPhone": "Llama y quédate con ella",
-    "ctaMail": "Escríbenos y quédate con ella",
-    "contact": "Habla con alguien del equipo",
-    "call": "Llámanos",
-    "close": "Cerrar",
-    "pill": "¿Qué pasa con esta web?",
-    "foot": "Pago seguro. {terms}. Si no la quieres, la retiramos al acabar el periodo sin coste.",
-    "termsLabel": "Condiciones",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+ "lang": "es",
+ "locale": "es_ES",
+ "ogLocale": "es_ES",
+ "pathPrefix": "../",
+ "countryName": "España",
+ "brand_sub": "Recanvis d'automòbil · Vilanova",
+ "nav": {
+  "s1": "La tienda",
+  "s2": "Qué encontrarás",
+  "s3": "Cómo comprar",
+  "s4": "Detrás del mostrador",
+  "s5": "Opiniones",
+  "contact": "Contacto",
+  "skip": "Ve al contenido principal",
+  "label": "Navegación principal"
+ },
+ "hero": {
+  "eyebrow": "Ronda Ibèrica, 169 · Vilanova i la Geltrú",
+  "title": "Recanvis i accessoris de cotxe",
+  "subtitle": "La pieza que te falta para el coche, encontrada por modelo o por matrícula. Aceite, filtros y recambio con el consejo de quien sabe.",
+  "ctaPrimary": "Llamar a la tienda",
+  "ctaSecondary": "Cómo llegar",
+  "fact1": "Recambios para todas las marcas",
+  "fact2": "Aceites, filtros y baterías",
+  "fact3": "Búsqueda por matrícula",
+  "viewOnGoogle": "Ver la ficha en Google",
+  "photoAlt": "Interior de la tienda de recambios, con piezas y aceites",
+  "photoCredit": "Foto",
+  "headline": "Recambios y accesorios de coche"
+ },
+ "about": {
+  "eyebrow": "La tienda",
+  "title": "Una tienda donde la pieza correcta llega enseguida",
+  "lead": "Castañeda es una tienda de recambios y accesorios de automóvil en la Ronda Ibèrica, en Vilanova.",
+  "body1": "El problema de los recambios no es el precio: es acertar la referencia. Con el modelo del coche o la matrícula se busca la pieza exacta, y si no está en el mostrador se pide y se avisa cuando llega.",
+  "body2": "Los clientes destacan el conocimiento: quien atiende sabe qué va bien y qué no, y eso ahorra viajes y devoluciones. También el precio, que suele ser mejor que en otros sitios.",
+  "fact1Label": "On som",
+  "fact1Value": "Ronda Ibèrica",
+  "fact2Label": "Marques",
+  "fact2Value": "Totes les habituals",
+  "fact3Label": "Cerca",
+  "fact3Value": "Per matrícula",
+  "fact4Label": "Consell",
+  "fact4Value": "Inclòs"
+ },
+ "features": {
+  "eyebrow": "Qué encontrarás",
+  "title": "Qué encontrarás",
+  "lead": "El recambio que se usa cada día y la pieza concreta que hay que encargar. Todo con consejo.",
+  "items": {
+   "p1": {
+    "title": "Recambio mecánico",
+    "text": "Filtros, frenos, embrague y piezas de motor para las marcas habituales."
+   },
+   "p2": {
+    "title": "Aceites y líquidos",
+    "text": "El aceite que pide el fabricante, refrigerante y líquido de frenos, sin equivocarse de tipo."
+   },
+   "p3": {
+    "title": "Baterías",
+    "text": "Con el amperaje y la medida que necesita el coche, y el consejo de cómo cuidarlas."
+   },
+   "p4": {
+    "title": "Accesorios",
+    "text": "Herramientas, limpieza y lo necesario para mantener el coche en condiciones."
+   },
+   "p5": {
+    "title": "Encargos",
+    "text": "Si la pieza no está en el mostrador, se pide y se avisa cuando llega."
+   },
+   "p6": {
+    "title": "Consejo",
+    "text": "Qué recambio encaja, qué aceite toca y qué se puede hacer uno mismo."
+   }
   }
+ },
+ "menu": {
+  "eyebrow": "Cómo comprar",
+  "title": "Cómo encontrar la pieza",
+  "lead": "Con el modelo o la matrícula se puede buscar la referencia exacta.",
+  "note": "Si tienes el número de chasis, tráelo: es la forma más segura de acertar la pieza.",
+  "items": {
+   "s1": {
+    "title": "Dices el coche",
+    "text": "Marca, modelo, año o matrícula: con eso se busca la referencia."
+   },
+   "s2": {
+    "title": "Se comprueba",
+    "text": "Se mira que la pieza encaje con el motor y el acabado del vehículo."
+   },
+   "s3": {
+    "title": "Se elige",
+    "text": "Entre las opciones disponibles, con el consejo de cuál conviene."
+   },
+   "s4": {
+    "title": "Te lo llevas",
+    "text": "O se encarga y se avisa cuando llega, si no está en el mostrador."
+   }
+  }
+ },
+ "aside": {
+  "eyebrow": "Detrás del mostrador",
+  "title": "Acertar la referencia es medio trabajo",
+  "text": "No todas las piezas de un mismo modelo son iguales: hay años, motores y acabados diferentes. Por eso la matrícula o el número de chasis son el mejor punto de partida.",
+  "note": "Si no sabes qué pieza necesitas, trae una foto de la pieza vieja o la matrícula: con eso se puede buscar.",
+  "chip1": "Recambio",
+  "chip2": "Aceites",
+  "chip3": "Baterías",
+  "chip4": "Accesorios"
+ },
+ "reviews": {
+  "eyebrow": "Opiniones",
+  "title": "Lo que dicen los clientes",
+  "lead": "Opiniones publicadas en la ficha de Google de la tienda, reproducidas tal como las escribieron.",
+  "starsLabel": "{n} de 5 estrellas",
+  "reviewsWord": "opiniones",
+  "onGoogle": "en Google",
+  "readAll": "Leer todas las opiniones",
+  "items": {
+   "r1": {
+    "text": "Servicio excelente de la mano de José. Muy profesional, amable y siempre dispuesto a ayudar a encontrar la pieza correcta. Servicio rápido, buenos precios y gran conocimiento del sector.",
+    "author": "Makanaki",
+    "meta": "Hace 5 meses",
+    "stars": 5
+   },
+   "r2": {
+    "text": "Muy buena experiencia comprando aceite para mi Ford Puma. Encontré exactamente el producto que necesitaba a buen precio, y llegó enseguida. Todo encajó perfectamente.",
+    "author": "Vaskovaelitsa Super Mama",
+    "meta": "Hace 6 meses",
+    "stars": 5
+   },
+   "r3": {
+    "text": "Servicio excelente y muy profesional. Son un equipo fantástico.",
+    "author": "Marta Batlle",
+    "meta": "Hace un mes",
+    "stars": 5
+   }
+  }
+ },
+ "contact": {
+  "eyebrow": "Contacto",
+  "title": "Pasa por la tienda o llama",
+  "lead": "Para saber si hay una pieza, llama con la matrícula a mano: se puede comprobar en el momento.",
+  "addressLabel": "Dirección",
+  "phoneNote": "Llamada directa a la tienda.",
+  "plusCodeLabel": "Plus code",
+  "listingLabel": "Ficha en Google",
+  "mapNote": "El mapa se carga cuando aceptas las cookies. También puedes abrir la ubicación directamente en Google Maps.",
+  "mapLoad": "Cargar el mapa",
+  "mapTitle": "Mapa con la ubicación de la tienda",
+  "ctaCall": "Llamar a la tienda",
+  "ctaDirections": "Indicaciones",
+  "whatsappCta": "Escribir por WhatsApp"
+ },
+ "footer": {
+  "tagline": "Recambios y accesorios de automóvil en la Ronda Ibèrica, Vilanova.",
+  "navTitle": "Secciones",
+  "contactTitle": "Contacto",
+  "legalTitle": "Información",
+  "siteLink": "Ficha en Google",
+  "legal": "Este sitio solo usa cookies analíticas, y solo si las aceptas. No hay publicidad ni perfiles de visitantes."
+ },
+ "meta": {
+  "title": "Castañeda · Recanvis i accessoris de cotxe · Vilanova i la Geltrú",
+  "description": "Botiga de recanvis d'automòbil a la Ronda Ibèrica, 169, Vilanova i la Geltrú. Peces, olis, filtres i accessoris, amb cerca per matrícula i consell.",
+  "ogAlt": "Castañeda, botiga de recanvis a Vilanova i la Geltrú"
+ },
+ "brand": {
+  "sub": "Recambios de automóvil · Vilanova"
+ },
+ "cookies": {
+  "policy": "Cookies",
+  "accept": "Aceptar",
+  "reject": "Solo esenciales",
+  "text": "Usamos cookies analíticas para saber cómo se consulta el sitio. Puedes aceptarlas o quedarte solo con las esenciales."
+ },
+ "a11y": {
+  "langSwitch": "Cambio de idioma",
+  "menuToggle": "Abre el menú"
+ },
+ "offer": {
+  "kicker": "La hemos hecho a medida para tu negocio",
+  "title": "Solo tienes que decidir si la quieres.",
+  "lead": "",
+  "priceWasLabel": "Hacerla desde cero",
+  "priceWas": "800 – 1.800 € + mantenimiento",
+  "priceNowLabel": "Con nosotros",
+  "priceNow": "120 €",
+  "priceNowNote": "al año + IVA",
+  "priceEquiv": "Son 10 € al mes, todo incluido.",
+  "features": [
+   "Tu dirección, tu teléfono y tu horario, tal como son",
+   "Tus opiniones de Google, sin inventar ninguna",
+   "En catalán, castellano e inglés",
+   "Subdominio y hosting incluido",
+   "Diseñado para móvil, tableta y ordenador"
+  ],
+  "until": "En línea hasta el",
+  "days": "Quedan {n} días",
+  "cta": "Me la quedo",
+  "ctaPhone": "Llama y quédate con ella",
+  "ctaMail": "Escríbenos y quédate con ella",
+  "contact": "Habla con alguien del equipo",
+  "call": "Llámanos",
+  "close": "Cerrar",
+  "pill": "¿Qué pasa con esta web?",
+  "foot": "{terms}",
+  "termsLabel": "Condiciones",
+  "termsHref": "https://websites.datarellie.com/conditions.html"
+ }
 }
