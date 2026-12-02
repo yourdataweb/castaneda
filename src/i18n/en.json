@@ -1,213 +1,212 @@
 {
- "lang": "en",
- "locale": "en_GB",
- "ogLocale": "en_GB",
- "pathPrefix": "../",
- "countryName": "Spain",
- "brand_sub": "Recanvis d'automòbil · Vilanova",
- "nav": {
-  "s1": "The shop",
-  "s2": "What you'll find",
-  "s3": "How to buy",
-  "s4": "Behind the counter",
-  "s5": "Reviews",
-  "contact": "Contact",
-  "skip": "Skip to main content",
-  "label": "Main navigation"
- },
- "hero": {
-  "eyebrow": "Ronda Ibèrica, 169 · Vilanova i la Geltrú",
-  "title": "Recanvis i accessoris de cotxe",
-  "subtitle": "The part your car needs, found by model or registration. Oil, filters and parts with advice from someone who knows.",
-  "ctaPrimary": "Call the shop",
-  "ctaSecondary": "Get directions",
-  "fact1": "Parts for all makes",
-  "fact2": "Oils, filters and batteries",
-  "fact3": "Search by registration",
-  "viewOnGoogle": "See the Google listing",
-  "photoAlt": "Inside the car parts shop, with parts and oils",
-  "photoCredit": "Photo",
-  "headline": "Car parts and accessories"
- },
- "about": {
-  "eyebrow": "The shop",
-  "title": "A shop where the right part arrives quickly",
-  "lead": "Castañeda is a car parts and accessories shop on Ronda Ibèrica in Vilanova.",
-  "body1": "The hard part of car parts is not the price: it is getting the reference right. With the model or the registration the exact part is found, and if it is not on the shelf it is ordered and you are told when it lands.",
-  "body2": "Clients highlight the knowledge: whoever serves knows what fits and what does not, which saves trips and returns. Also the price, usually better than elsewhere.",
-  "fact1Label": "On som",
-  "fact1Value": "Ronda Ibèrica",
-  "fact2Label": "Marques",
-  "fact2Value": "Totes les habituals",
-  "fact3Label": "Cerca",
-  "fact3Value": "Per matrícula",
-  "fact4Label": "Consell",
-  "fact4Value": "Inclòs"
- },
- "features": {
-  "eyebrow": "What you'll find",
-  "title": "What you will find",
-  "lead": "The parts used every day and the specific piece that has to be ordered. All with advice.",
-  "items": {
-   "p1": {
-    "title": "Mechanical parts",
-    "text": "Filters, brakes, clutches and engine parts for the usual makes."
-   },
-   "p2": {
-    "title": "Oils and fluids",
-    "text": "The oil the manufacturer specifies, coolant and brake fluid, without getting the type wrong."
-   },
-   "p3": {
-    "title": "Batteries",
-    "text": "At the amperage and size the car needs, with advice on looking after them."
-   },
-   "p4": {
-    "title": "Accessories",
-    "text": "Tools, cleaning products and what it takes to keep the car in shape."
-   },
-   "p5": {
-    "title": "Orders",
-    "text": "If the part is not on the shelf, it is ordered and you are called when it arrives."
-   },
-   "p6": {
-    "title": "Advice",
-    "text": "Which part fits, which oil is due, and what you can do yourself."
-   }
+  "lang": "en",
+  "locale": "en_GB",
+  "ogLocale": "en_GB",
+  "pathPrefix": "../",
+  "countryName": "Spain",
+  "brand_sub": "Recanvis d'automòbil · Vilanova",
+  "nav": {
+    "s1": "The shop",
+    "s2": "What you'll find",
+    "s3": "How to buy",
+    "s4": "Behind the counter",
+    "s5": "Reviews",
+    "contact": "Contact",
+    "skip": "Skip to main content",
+    "label": "Main navigation"
+  },
+  "hero": {
+    "eyebrow": "Ronda Ibèrica, 169 · Vilanova i la Geltrú",
+    "title": "Recanvis i accessoris de cotxe",
+    "subtitle": "The part your car needs, found by model or registration. Oil, filters and parts with advice from someone who knows.",
+    "ctaPrimary": "Call the shop",
+    "ctaSecondary": "Get directions",
+    "fact1": "Parts for all makes",
+    "fact2": "Oils, filters and batteries",
+    "fact3": "Search by registration",
+    "viewOnGoogle": "See the Google listing",
+    "photoAlt": "Inside the car parts shop, with parts and oils",
+    "photoCredit": "Photo",
+    "headline": "Car parts and accessories"
+  },
+  "about": {
+    "eyebrow": "The shop",
+    "title": "A shop where the right part arrives quickly",
+    "lead": "Castañeda is a car parts and accessories shop on Ronda Ibèrica in Vilanova.",
+    "body1": "The hard part of car parts is not the price: it is getting the reference right. With the model or the registration the exact part is found, and if it is not on the shelf it is ordered and you are told when it lands.",
+    "body2": "Clients highlight the knowledge: whoever serves knows what fits and what does not, which saves trips and returns. Also the price, usually better than elsewhere.",
+    "fact1Label": "On som",
+    "fact1Value": "Ronda Ibèrica",
+    "fact2Label": "Marques",
+    "fact2Value": "Totes les habituals",
+    "fact3Label": "Cerca",
+    "fact3Value": "Per matrícula",
+    "fact4Label": "Consell",
+    "fact4Value": "Inclòs"
+  },
+  "features": {
+    "eyebrow": "What you'll find",
+    "title": "What you will find",
+    "lead": "The parts used every day and the specific piece that has to be ordered. All with advice.",
+    "items": {
+      "p1": {
+        "title": "Mechanical parts",
+        "text": "Filters, brakes, clutches and engine parts for the usual makes."
+      },
+      "p2": {
+        "title": "Oils and fluids",
+        "text": "The oil the manufacturer specifies, coolant and brake fluid, without getting the type wrong."
+      },
+      "p3": {
+        "title": "Batteries",
+        "text": "At the amperage and size the car needs, with advice on looking after them."
+      },
+      "p4": {
+        "title": "Accessories",
+        "text": "Tools, cleaning products and what it takes to keep the car in shape."
+      },
+      "p5": {
+        "title": "Orders",
+        "text": "If the part is not on the shelf, it is ordered and you are called when it arrives."
+      },
+      "p6": {
+        "title": "Advice",
+        "text": "Which part fits, which oil is due, and what you can do yourself."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "How to buy",
+    "title": "How to find the part",
+    "lead": "With the model or the registration, the exact reference can be looked up.",
+    "note": "If you have the chassis number, bring it: it is the surest way to get the right part.",
+    "items": {
+      "s1": {
+        "title": "You name the car",
+        "text": "Make, model, year or registration: that is enough to search the reference."
+      },
+      "s2": {
+        "title": "It is checked",
+        "text": "The part is matched to the engine and trim of the car."
+      },
+      "s3": {
+        "title": "You choose",
+        "text": "From the options available, with advice on which one to take."
+      },
+      "s4": {
+        "title": "You take it away",
+        "text": "Or it is ordered and you are told when it arrives."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Behind the counter",
+    "title": "Getting the reference right is half the job",
+    "text": "Not all parts for one model are the same: years, engines and trims differ. That is why the registration or chassis number is the best starting point.",
+    "note": "If you do not know which part you need, bring a photo of the old one or the registration: it can be looked up.",
+    "chip1": "Parts",
+    "chip2": "Oils",
+    "chip3": "Batteries",
+    "chip4": "Accessories"
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "What customers say",
+    "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
+    "starsLabel": "{n} out of 5 stars",
+    "reviewsWord": "reviews",
+    "onGoogle": "on Google",
+    "readAll": "Read all reviews",
+    "items": {
+      "r1": {
+        "text": "Excellent service from Jose. Very professional, friendly and always willing to help find the right part. Fast service, good prices and great knowledge of the industry.",
+        "author": "Makanaki",
+        "meta": "5 months ago",
+        "stars": 5
+      },
+      "r2": {
+        "text": "A very good experience buying oil for my Ford Puma. I found exactly the product I needed at a good price, and it arrived quickly. Everything fitted perfectly.",
+        "author": "Vaskovaelitsa Super Mama",
+        "meta": "6 months ago",
+        "stars": 5
+      },
+      "r3": {
+        "text": "Excellent service and very professional. They are an amazing team.",
+        "author": "Marta Batlle",
+        "meta": "a month ago",
+        "stars": 5
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Drop by or call",
+    "lead": "To check whether a part is in, call with the registration to hand: it can be checked on the spot.",
+    "addressLabel": "Address",
+    "phoneNote": "Direct line to the shop.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Google listing",
+    "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
+    "mapLoad": "Load the map",
+    "mapTitle": "Map showing the shop location",
+    "ctaCall": "Call the shop",
+    "ctaDirections": "Directions",
+    "whatsappCta": "Message on WhatsApp"
+  },
+  "footer": {
+    "tagline": "Car parts and accessories on Ronda Ibèrica, Vilanova.",
+    "navTitle": "Sections",
+    "contactTitle": "Contact",
+    "legalTitle": "Information",
+    "siteLink": "Google listing",
+    "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
+  },
+  "meta": {
+    "title": "Castañeda · Recanvis i accessoris de cotxe · Vilanova i la Geltrú",
+    "description": "Botiga de recanvis d'automòbil a la Ronda Ibèrica, 169, Vilanova i la Geltrú. Peces, olis, filtres i accessoris, amb cerca per matrícula i consell.",
+    "ogAlt": "Castañeda, botiga de recanvis a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Car parts · Vilanova"
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "accept": "Accept",
+    "reject": "Essentials only",
+    "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
+  },
+  "a11y": {
+    "langSwitch": "Language switch",
+    "menuToggle": "Open the menu"
+  },
+  "offer": {
+    "kicker": "Made to measure for your business",
+    "title": "You only have to decide whether you want it.",
+    "lead": "",
+    "priceWasLabel": "Building it from scratch",
+    "priceWas": "€800 – 1,800 + maintenance",
+    "priceNowLabel": "With us",
+    "priceNow": "€120",
+    "priceNowNote": "a year + VAT",
+    "priceEquiv": "",
+    "features": [
+      "Subdomain and hosting included",
+      "In Catalan, Spanish and English",
+      "Designed for mobile, tablet and desktop",
+      "With a selection of your customers' best Google reviews"
+    ],
+    "until": "Online until",
+    "days": "{n} days left",
+    "cta": "I'll take it",
+    "ctaPhone": "Call and keep it",
+    "ctaMail": "Write and keep it",
+    "contact": "Talk to someone on the team",
+    "call": "Call us",
+    "close": "Close",
+    "pill": "What is this website?",
+    "foot": "{terms}",
+    "termsLabel": "Terms",
+    "termsHref": "https://websites.datarellie.com/conditions.html",
+    "barLead": "Your website for"
   }
- },
- "menu": {
-  "eyebrow": "How to buy",
-  "title": "How to find the part",
-  "lead": "With the model or the registration, the exact reference can be looked up.",
-  "note": "If you have the chassis number, bring it: it is the surest way to get the right part.",
-  "items": {
-   "s1": {
-    "title": "You name the car",
-    "text": "Make, model, year or registration: that is enough to search the reference."
-   },
-   "s2": {
-    "title": "It is checked",
-    "text": "The part is matched to the engine and trim of the car."
-   },
-   "s3": {
-    "title": "You choose",
-    "text": "From the options available, with advice on which one to take."
-   },
-   "s4": {
-    "title": "You take it away",
-    "text": "Or it is ordered and you are told when it arrives."
-   }
-  }
- },
- "aside": {
-  "eyebrow": "Behind the counter",
-  "title": "Getting the reference right is half the job",
-  "text": "Not all parts for one model are the same: years, engines and trims differ. That is why the registration or chassis number is the best starting point.",
-  "note": "If you do not know which part you need, bring a photo of the old one or the registration: it can be looked up.",
-  "chip1": "Parts",
-  "chip2": "Oils",
-  "chip3": "Batteries",
-  "chip4": "Accessories"
- },
- "reviews": {
-  "eyebrow": "Reviews",
-  "title": "What customers say",
-  "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
-  "starsLabel": "{n} out of 5 stars",
-  "reviewsWord": "reviews",
-  "onGoogle": "on Google",
-  "readAll": "Read all reviews",
-  "items": {
-   "r1": {
-    "text": "Excellent service from Jose. Very professional, friendly and always willing to help find the right part. Fast service, good prices and great knowledge of the industry.",
-    "author": "Makanaki",
-    "meta": "5 months ago",
-    "stars": 5
-   },
-   "r2": {
-    "text": "A very good experience buying oil for my Ford Puma. I found exactly the product I needed at a good price, and it arrived quickly. Everything fitted perfectly.",
-    "author": "Vaskovaelitsa Super Mama",
-    "meta": "6 months ago",
-    "stars": 5
-   },
-   "r3": {
-    "text": "Excellent service and very professional. They are an amazing team.",
-    "author": "Marta Batlle",
-    "meta": "a month ago",
-    "stars": 5
-   }
-  }
- },
- "contact": {
-  "eyebrow": "Contact",
-  "title": "Drop by or call",
-  "lead": "To check whether a part is in, call with the registration to hand: it can be checked on the spot.",
-  "addressLabel": "Address",
-  "phoneNote": "Direct line to the shop.",
-  "plusCodeLabel": "Plus code",
-  "listingLabel": "Google listing",
-  "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
-  "mapLoad": "Load the map",
-  "mapTitle": "Map showing the shop location",
-  "ctaCall": "Call the shop",
-  "ctaDirections": "Directions",
-  "whatsappCta": "Message on WhatsApp"
- },
- "footer": {
-  "tagline": "Car parts and accessories on Ronda Ibèrica, Vilanova.",
-  "navTitle": "Sections",
-  "contactTitle": "Contact",
-  "legalTitle": "Information",
-  "siteLink": "Google listing",
-  "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
- },
- "meta": {
-  "title": "Castañeda · Recanvis i accessoris de cotxe · Vilanova i la Geltrú",
-  "description": "Botiga de recanvis d'automòbil a la Ronda Ibèrica, 169, Vilanova i la Geltrú. Peces, olis, filtres i accessoris, amb cerca per matrícula i consell.",
-  "ogAlt": "Castañeda, botiga de recanvis a Vilanova i la Geltrú"
- },
- "brand": {
-  "sub": "Car parts · Vilanova"
- },
- "cookies": {
-  "policy": "Cookies",
-  "accept": "Accept",
-  "reject": "Essentials only",
-  "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
- },
- "a11y": {
-  "langSwitch": "Language switch",
-  "menuToggle": "Open the menu"
- },
- "offer": {
-  "kicker": "Made to measure for your business",
-  "title": "You only have to decide whether you want it.",
-  "lead": "",
-  "priceWasLabel": "Building it from scratch",
-  "priceWas": "€800 – 1,800 + maintenance",
-  "priceNowLabel": "With us",
-  "priceNow": "€120",
-  "priceNowNote": "a year + VAT",
-  "priceEquiv": "That is €10 a month, all included.",
-  "features": [
-   "Your address, phone and opening hours, exactly as they are",
-   "Your real Google reviews, nothing invented",
-   "In Catalan, Spanish and English",
-   "Subdomain and hosting included",
-   "Designed for mobile, tablet and desktop"
-  ],
-  "until": "Online until",
-  "days": "{n} days left",
-  "cta": "I'll take it",
-  "ctaPhone": "Call and keep it",
-  "ctaMail": "Write and keep it",
-  "contact": "Talk to someone on the team",
-  "call": "Call us",
-  "close": "Close",
-  "pill": "What is this website?",
-  "foot": "{terms}",
-  "termsLabel": "Terms",
-  "termsHref": "https://websites.datarellie.com/conditions.html",
-  "barLead": "Your website for"
- }
 }
