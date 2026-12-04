@@ -3,8 +3,8 @@
   "short_name": "Castañeda",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f8fafb",
-  "theme_color": "#101720",
+  "background_color": "#faf8f4",
+  "theme_color": "#191814",
   "icons": [
     {
       "src": "assets/img/icon-192.png",
