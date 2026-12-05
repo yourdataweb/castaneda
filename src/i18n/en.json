@@ -4,7 +4,7 @@
   "ogLocale": "en_GB",
   "pathPrefix": "../",
   "countryName": "Spain",
-  "brand_sub": "Recanvis d'automòbil · Vilanova",
+  "brand_sub": "Car parts · Vilanova",
   "nav": {
     "s1": "The shop",
     "s2": "What you'll find",
@@ -17,7 +17,7 @@
   },
   "hero": {
     "eyebrow": "Ronda Ibèrica, 169 · Vilanova i la Geltrú",
-    "title": "Recanvis i accessoris de cotxe",
+    "title": "Car parts and accessories",
     "subtitle": "The part your car needs, found by model or registration. Oil, filters and parts with advice from someone who knows.",
     "ctaPrimary": "Call the shop",
     "ctaSecondary": "Get directions",
@@ -35,14 +35,14 @@
     "lead": "Castañeda is a car parts and accessories shop on Ronda Ibèrica in Vilanova.",
     "body1": "The hard part of car parts is not the price: it is getting the reference right. With the model or the registration the exact part is found, and if it is not on the shelf it is ordered and you are told when it lands.",
     "body2": "Clients highlight the knowledge: whoever serves knows what fits and what does not, which saves trips and returns. Also the price, usually better than elsewhere.",
-    "fact1Label": "On som",
+    "fact1Label": "Where we are",
     "fact1Value": "Ronda Ibèrica",
-    "fact2Label": "Marques",
-    "fact2Value": "Totes les habituals",
-    "fact3Label": "Cerca",
-    "fact3Value": "Per matrícula",
-    "fact4Label": "Consell",
-    "fact4Value": "Inclòs",
+    "fact2Label": "Brands",
+    "fact2Value": "All the usual ones",
+    "fact3Label": "Lookup",
+    "fact3Value": "By registration",
+    "fact4Label": "Advice",
+    "fact4Value": "Included",
     "illustrationAlt": "Illustration of a shop with stocked shelves and a counter"
   },
   "features": {
@@ -163,9 +163,9 @@
     "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
   },
   "meta": {
-    "title": "Castañeda · Recanvis i accessoris de cotxe · Vilanova i la Geltrú",
-    "description": "Botiga de recanvis d'automòbil a la Ronda Ibèrica, 169, Vilanova i la Geltrú. Peces, olis, filtres i accessoris, amb cerca per matrícula i consell.",
-    "ogAlt": "Castañeda, botiga de recanvis a Vilanova i la Geltrú"
+    "title": "Castañeda · Car parts and accessories · Vilanova i la Geltrú",
+    "description": "Car parts shop at Ronda Ibèrica, 169, Vilanova i la Geltrú. Parts, oils, filters and accessories, with lookup by registration and advice.",
+    "ogAlt": "Castañeda, car parts shop in Vilanova i la Geltrú"
   },
   "brand": {
     "sub": "Car parts · Vilanova"
@@ -189,7 +189,7 @@
     "priceNowLabel": "With us",
     "priceNow": "€120",
     "priceNowNote": "a year + VAT",
-    "priceEquiv": "That is €10 a month, all included.",
+    "priceEquiv": "",
     "features": [
       "Three languages: Catalan, Spanish and English",
       "Ready for Google and for AI assistants",
@@ -207,6 +207,6 @@
     "pill": "What is this website?",
     "foot": "Secure payment. {terms}. If you do not want it, we take it down when the period ends at no cost.",
     "termsLabel": "Terms",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }
